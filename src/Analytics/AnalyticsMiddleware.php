@@ -31,7 +31,7 @@ class AnalyticsMiddleware implements HTTPMiddleware
     private ?AnalyticsRequestValidator $validator = null;
 
     private static array $dependencies = [
-        'logger' => '%$' . LoggerInterface::class . '.errorhandler',
+        'logger' => '%$' . LoggerInterface::class,
         'validator' => '%$' . AnalyticsRequestValidator::class,
     ];
 
